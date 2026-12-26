@@ -1,0 +1,5 @@
+day,direct_pairs,trips,first_after_0830,last_before_2300,last_before_2330,last_before_midnight,last_60min_before_close,last_30min_before_close
+Mon–Thu,1520,1154,0,388,988,1509,388,988
+Friday,1520,1196,0,0,0,358,358,1002
+Saturday,1520,868,0,388,1004,1511,388,1004
+Sunday,1520,719,0,384,1036,1512,384,1036

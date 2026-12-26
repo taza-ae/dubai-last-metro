@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="552" viewBox="0 0 1060 552" role="img" aria-labelledby="title desc"><title id="title">From Terminal 3, the next train may stop short</title><desc id="desc">Direct trains on a Monday–Thursday service day, by destination from Airport Terminal 3</desc>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0.00" y="0.00" width="1060.00" height="552.00" fill="#ffffff"/>
+<rect x="40.00" y="28.00" width="52.00" height="6.00" fill="#bd4918"/>
+<text x="40.00" y="80.00" text-anchor="start" font-size="32" fill="#10293f" font-weight="700">From Terminal 3, the next train may stop short</text>
+<text x="40.00" y="119.00" text-anchor="start" font-size="20" fill="#456077" font-weight="400">Direct trains on a Monday–Thursday service day, by destination from Airport Terminal 3</text>
+<rect x="40.00" y="485.00" width="980.00" height="1.00" fill="#dce6ec"/>
+<text x="40.00" y="525.00" text-anchor="start" font-size="19" fill="#006f6a" font-weight="700">Taza · taza.ae</text>
+<text x="1020.00" y="525.00" text-anchor="end" font-size="17" fill="#456077" font-weight="400">Roads and Transport Authority · Dubai Metro GTFS dated 20 November 2026</text>
+<text x="40.00" y="175.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Business Bay</text>
+<rect x="279.00" y="157.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="157.00" width="597.00" height="24.00" fill="#006f6a"/>
+<text x="1015.00" y="176.00" text-anchor="end" font-size="20" fill="#006f6a" font-weight="700">357</text>
+<text x="40.00" y="219.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Al Fardan Exchange</text>
+<rect x="279.00" y="201.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="201.00" width="597.00" height="24.00" fill="#006f6a"/>
+<text x="1015.00" y="220.00" text-anchor="end" font-size="20" fill="#006f6a" font-weight="700">357</text>
+<text x="40.00" y="263.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">DMCC</text>
+<rect x="279.00" y="245.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="245.00" width="449.84" height="24.00" fill="#006f6a"/>
+<text x="1015.00" y="264.00" text-anchor="end" font-size="20" fill="#006f6a" font-weight="700">269</text>
+<text x="40.00" y="307.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">National Paints</text>
+<rect x="279.00" y="289.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="289.00" width="449.84" height="24.00" fill="#006f6a"/>
+<text x="1015.00" y="308.00" text-anchor="end" font-size="20" fill="#006f6a" font-weight="700">269</text>
+<text x="40.00" y="351.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Life Pharmacy</text>
+<rect x="279.00" y="333.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="333.00" width="225.76" height="24.00" fill="#bd4918"/>
+<text x="1015.00" y="352.00" text-anchor="end" font-size="20" fill="#bd4918" font-weight="700">135</text>
+<text x="40.00" y="395.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">EXPO 2020</text>
+<rect x="279.00" y="377.00" width="599.00" height="24.00" fill="#ecf1f4"/>
+<rect x="279.00" y="377.00" width="224.08" height="24.00" fill="#bd4918"/>
+<text x="1015.00" y="396.00" text-anchor="end" font-size="20" fill="#bd4918" font-weight="700">134</text>
+<text x="40.00" y="456.00" text-anchor="start" font-size="18" fill="#10293f" font-weight="400">Many trains serve several of these stations. The bars overlap and should not be added.</text>
+</g></svg>

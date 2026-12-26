@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "When does the last direct Dubai Metro train leave?"
+abstract: "At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026. Dated schedule only. Check current trains and station access with RTA before travel. Directional station pairs count equally. Transfers, special hours and live disruptions are excluded. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-last-metro"
+url: "https://github.com/taza-ae/dubai-last-metro"
+license: MIT
+keywords: ["Dubai", "data journalism", "Dubai Metro", "last train", "Dubai airport", "RTA timetable", "Red Line", "Green Line"]

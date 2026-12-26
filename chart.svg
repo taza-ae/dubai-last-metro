@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="590" viewBox="0 0 1060 590" role="img" aria-labelledby="title desc"><title id="title">Which direct trips still have a train left?</title><desc id="desc">Monday–Thursday · share of 1,520 station pairs with a departure at or after the time shown</desc>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0.00" y="0.00" width="1060.00" height="590.00" fill="#ffffff"/>
+<rect x="40.00" y="28.00" width="52.00" height="6.00" fill="#bd4918"/>
+<text x="40.00" y="80.00" text-anchor="start" font-size="32" fill="#10293f" font-weight="700">Which direct trips still have a train left?</text>
+<text x="40.00" y="119.00" text-anchor="start" font-size="20" fill="#456077" font-weight="400">Monday–Thursday · share of 1,520 station pairs with a departure at or after the time shown</text>
+<rect x="40.00" y="523.00" width="980.00" height="1.00" fill="#dce6ec"/>
+<text x="40.00" y="563.00" text-anchor="start" font-size="19" fill="#006f6a" font-weight="700">Taza · taza.ae</text>
+<text x="1020.00" y="563.00" text-anchor="end" font-size="17" fill="#456077" font-weight="400">Roads and Transport Authority · Dubai Metro GTFS dated 20 November 2026</text>
+<rect x="90.00" y="445.00" width="925.00" height="1.00" fill="#dce6ec"/>
+<text x="77.00" y="451.00" text-anchor="end" font-size="18" fill="#456077" font-weight="400">0%</text>
+<rect x="90.00" y="379.00" width="925.00" height="1.00" fill="#dce6ec"/>
+<text x="77.00" y="385.00" text-anchor="end" font-size="18" fill="#456077" font-weight="400">25%</text>
+<rect x="90.00" y="313.00" width="925.00" height="1.00" fill="#dce6ec"/>
+<text x="77.00" y="319.00" text-anchor="end" font-size="18" fill="#456077" font-weight="400">50%</text>
+<rect x="90.00" y="247.00" width="925.00" height="1.00" fill="#dce6ec"/>
+<text x="77.00" y="253.00" text-anchor="end" font-size="18" fill="#456077" font-weight="400">75%</text>
+<rect x="90.00" y="181.00" width="925.00" height="1.00" fill="#dce6ec"/>
+<text x="77.00" y="187.00" text-anchor="end" font-size="18" fill="#456077" font-weight="400">100%</text>
+<rect x="109.00" y="181.00" width="60.00" height="264.00" fill="#006f6a"/>
+<text x="139.00" y="169.00" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">100.0%</text>
+<text x="139.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">22:30</text>
+<rect x="201.00" y="186.21" width="60.00" height="258.79" fill="#006f6a"/>
+<text x="231.00" y="174.21" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">98.0%</text>
+<text x="231.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">22:45</text>
+<rect x="293.00" y="248.39" width="60.00" height="196.61" fill="#006f6a"/>
+<text x="323.00" y="236.39" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">74.5%</text>
+<text x="323.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:00</text>
+<rect x="385.00" y="301.02" width="60.00" height="143.98" fill="#006f6a"/>
+<text x="415.00" y="289.02" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">54.5%</text>
+<text x="415.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:15</text>
+<rect x="477.00" y="352.60" width="60.00" height="92.40" fill="#bd4918"/>
+<text x="507.00" y="340.60" text-anchor="middle" font-size="18" fill="#bd4918" font-weight="700">35.0%</text>
+<text x="507.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:30</text>
+<rect x="569.00" y="397.41" width="60.00" height="47.59" fill="#006f6a"/>
+<text x="599.00" y="385.41" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">18.0%</text>
+<text x="599.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:40</text>
+<rect x="661.00" y="415.82" width="60.00" height="29.18" fill="#006f6a"/>
+<text x="691.00" y="403.82" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">11.1%</text>
+<text x="691.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:45</text>
+<rect x="753.00" y="428.33" width="60.00" height="16.67" fill="#006f6a"/>
+<text x="783.00" y="416.33" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">6.3%</text>
+<text x="783.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:50</text>
+<rect x="845.00" y="438.57" width="60.00" height="6.43" fill="#006f6a"/>
+<text x="875.00" y="426.57" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">2.4%</text>
+<text x="875.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">23:55</text>
+<rect x="937.00" y="443.09" width="60.00" height="1.91" fill="#006f6a"/>
+<text x="967.00" y="431.09" text-anchor="middle" font-size="18" fill="#006f6a" font-weight="700">0.7%</text>
+<text x="967.00" y="478.00" text-anchor="middle" font-size="18" fill="#10293f" font-weight="700">24:00</text>
+<text x="40.00" y="510.00" text-anchor="start" font-size="17" fill="#456077" font-weight="400">Every direction counts separately. Direct scheduled journeys only. Check the current RTA timetable.</text>
+</g></svg>

@@ -1,0 +1,33 @@
+{
+  "title": "When does the last direct Dubai Metro train leave?",
+  "description": "<p><strong>At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026.</strong></p><p>At Airport Terminal 3, 357 trains served Business Bay on a Monday–Thursday service day. Just 134 of them continued to EXPO 2020.</p><p>RTA timetable snapshot · 20 November 2026. Enumerate every ordered pair of stations on the same train in the Red and Green Line schedules. Compare the final scheduled departure with cutoffs before station closing on four service days.</p><p>Dated schedule only. Check current trains and station access with RTA before travel. Directional station pairs count equally. Transfers, special hours and live disruptions are excluded.</p><p>6,080 rows, 3 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-last-metro\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-last-metro\">Research and sources</a></p><p>وفق جدول مترو دبي المؤرخ في ٢٠ نوفمبر ٢٠٢٦، بقيت عند الساعة ١١ والنصف ليلاً رحلة مباشرة متاحة على ٥٣٢ مساراً من أصل ١٥٢٠ من الاثنين إلى الخميس.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Roads and Transport Authority, Dubai · GTFS dated 20 November 2026. MIT for code, Dubai Open Data Licence for derived tables. See <a href=\"https://github.com/taza-ae/dubai-last-metro/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Dubai Metro",
+    "last train",
+    "Dubai airport",
+    "RTA timetable",
+    "Red Line",
+    "Green Line"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-last-metro",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

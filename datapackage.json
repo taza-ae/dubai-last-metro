@@ -1,0 +1,102 @@
+{
+  "name": "dubai-last-metro",
+  "title": "When does the last direct Dubai Metro train leave?",
+  "description": "At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026. Dated schedule only. Check current trains and station access with RTA before travel. Directional station pairs count equally. Transfers, special hours and live disruptions are excluded.",
+  "homepage": "https://github.com/taza-ae/dubai-last-metro",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "Dubai-Open-Data-Licence",
+      "title": "Dubai Open Data Licence",
+      "path": "https://github.com/taza-ae/dubai-last-metro/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "day",
+            "type": "string",
+            "description": "Service day in Dubai"
+          },
+          {
+            "name": "origin",
+            "type": "string",
+            "description": "Boarding station"
+          },
+          {
+            "name": "destination",
+            "type": "string",
+            "description": "Later station on the same train"
+          },
+          {
+            "name": "trains",
+            "type": "integer",
+            "description": "Direct scheduled trains per service day"
+          },
+          {
+            "name": "first",
+            "type": "string",
+            "description": "First scheduled departure in GTFS local time"
+          },
+          {
+            "name": "last",
+            "type": "string",
+            "description": "Last scheduled departure in GTFS local time"
+          },
+          {
+            "name": "final_arrival",
+            "type": "string",
+            "description": "Arrival of the final direct departure in GTFS local time"
+          },
+          {
+            "name": "median_ride_min",
+            "type": "number",
+            "description": "Median time aboard in minutes"
+          },
+          {
+            "name": "median_gap_min",
+            "type": "number",
+            "description": "Median interval between direct departures in minutes"
+          },
+          {
+            "name": "longest_gap_min",
+            "type": "number",
+            "description": "Longest interval between direct departures in minutes"
+          },
+          {
+            "name": "after_2300",
+            "type": "integer",
+            "description": "Direct departures at or after 23:00"
+          }
+        ]
+      }
+    },
+    {
+      "name": "branches",
+      "path": "branches.csv",
+      "format": "csv"
+    },
+    {
+      "name": "coverage",
+      "path": "coverage.csv",
+      "format": "csv"
+    },
+    {
+      "name": "days",
+      "path": "days.csv",
+      "format": "csv"
+    }
+  ]
+}

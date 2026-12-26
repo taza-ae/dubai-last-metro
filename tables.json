@@ -1,0 +1,66 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 6080,
+    "fields": [
+      "day",
+      "origin",
+      "destination",
+      "trains",
+      "first",
+      "last",
+      "final_arrival",
+      "median_ride_min",
+      "median_gap_min",
+      "longest_gap_min",
+      "after_2300"
+    ]
+  },
+  {
+    "name": "branches",
+    "path": "branches.csv",
+    "rows": 10,
+    "fields": [
+      "day",
+      "terminal",
+      "trains",
+      "first",
+      "last",
+      "morning_0700_0900",
+      "evening_1700_1900"
+    ]
+  },
+  {
+    "name": "coverage",
+    "path": "coverage.csv",
+    "rows": 40,
+    "fields": [
+      "day",
+      "minutes_before_close",
+      "at",
+      "available",
+      "unavailable",
+      "coverage_pct",
+      "equal_origin_pct",
+      "origins_with_service",
+      "origins_full"
+    ]
+  },
+  {
+    "name": "days",
+    "path": "days.csv",
+    "rows": 4,
+    "fields": [
+      "day",
+      "direct_pairs",
+      "trips",
+      "first_after_0830",
+      "last_before_2300",
+      "last_before_2330",
+      "last_before_midnight",
+      "last_60min_before_close",
+      "last_30min_before_close"
+    ]
+  }
+]

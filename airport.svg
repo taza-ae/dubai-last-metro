@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="593" viewBox="0 0 1060 593" role="img" aria-labelledby="title desc"><title id="title">The last direct train to Airport Terminal 3</title><desc id="desc">Scheduled departure from each station, Monday–Thursday · Dubai local time</desc>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0.00" y="0.00" width="1060.00" height="593.00" fill="#ffffff"/>
+<rect x="40.00" y="28.00" width="52.00" height="6.00" fill="#bd4918"/>
+<text x="40.00" y="80.00" text-anchor="start" font-size="32" fill="#10293f" font-weight="700">The last direct train to Airport Terminal 3</text>
+<text x="40.00" y="119.00" text-anchor="start" font-size="20" fill="#456077" font-weight="400">Scheduled departure from each station, Monday–Thursday · Dubai local time</text>
+<rect x="40.00" y="526.00" width="980.00" height="1.00" fill="#dce6ec"/>
+<text x="40.00" y="566.00" text-anchor="start" font-size="19" fill="#006f6a" font-weight="700">Taza · taza.ae</text>
+<text x="1020.00" y="566.00" text-anchor="end" font-size="17" fill="#456077" font-weight="400">Roads and Transport Authority · Dubai Metro GTFS dated 20 November 2026</text>
+<rect x="292.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="292.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">22:30</text>
+<rect x="411.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="411.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">22:45</text>
+<rect x="530.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="530.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">23:00</text>
+<rect x="649.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="649.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">23:15</text>
+<rect x="768.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="768.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">23:30</text>
+<rect x="887.00" y="173.00" width="1.00" height="316.00" fill="#dce6ec"/>
+<text x="887.00" y="158.00" text-anchor="middle" font-size="17" fill="#456077" font-weight="400">23:45</text>
+<text x="40.00" y="206.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">EXPO 2020</text>
+<rect x="292.00" y="197.00" width="115.96" height="4.00" fill="#dce6ec"/>
+<rect x="400.96" y="192.00" width="14.00" height="14.00" fill="#bd4918"/>
+<text x="425.96" y="206.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">22:44</text>
+<text x="40.00" y="251.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Life Pharmacy</text>
+<rect x="292.00" y="242.00" width="181.01" height="4.00" fill="#dce6ec"/>
+<rect x="466.01" y="237.00" width="14.00" height="14.00" fill="#bd4918"/>
+<text x="491.01" y="251.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">22:52</text>
+<text x="40.00" y="296.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">DMCC</text>
+<rect x="292.00" y="287.00" width="310.06" height="4.00" fill="#dce6ec"/>
+<rect x="595.06" y="282.00" width="14.00" height="14.00" fill="#006f6a"/>
+<text x="620.06" y="296.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">23:09</text>
+<text x="40.00" y="341.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Mall of the Emirates</text>
+<rect x="292.00" y="332.00" width="410.02" height="4.00" fill="#dce6ec"/>
+<rect x="695.02" y="327.00" width="14.00" height="14.00" fill="#006f6a"/>
+<text x="720.02" y="341.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">23:21</text>
+<text x="40.00" y="386.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Business Bay</text>
+<rect x="292.00" y="377.00" width="498.48" height="4.00" fill="#dce6ec"/>
+<rect x="783.48" y="372.00" width="14.00" height="14.00" fill="#006f6a"/>
+<text x="808.48" y="386.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">23:32</text>
+<text x="40.00" y="431.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">BurJuman</text>
+<rect x="292.00" y="422.00" width="621.05" height="4.00" fill="#dce6ec"/>
+<rect x="906.05" y="417.00" width="14.00" height="14.00" fill="#006f6a"/>
+<text x="931.05" y="431.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">23:48</text>
+<text x="40.00" y="476.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">Union</text>
+<rect x="292.00" y="467.00" width="643.00" height="4.00" fill="#dce6ec"/>
+<rect x="928.00" y="462.00" width="14.00" height="14.00" fill="#006f6a"/>
+<text x="953.00" y="476.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">23:51</text>
+<text x="40.00" y="510.00" text-anchor="start" font-size="17" fill="#456077" font-weight="400">Times show the departure minute in the November snapshot. Allow extra time and check RTA before travel.</text>
+</g></svg>
