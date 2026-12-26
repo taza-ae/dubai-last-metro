@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-last-metro",
-  "credit": "Taza (https://taza.ae/), “When does the last direct Dubai Metro train leave?” v1.0.0. Data from Roads and Transport Authority, Dubai · GTFS dated 20 November 2026. https://github.com/taza-ae/dubai-last-metro/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “When does the last direct Dubai Metro train leave?” v1.0.0. Data from Roads and Transport Authority, Dubai · GTFS dated 20 November 2026. https://doi.org/10.5281/zenodo.25669645",
   "provider": "Roads and Transport Authority, Dubai · GTFS dated 20 November 2026",
   "license": "Dubai Open Data Licence",
   "terms": "https://github.com/taza-ae/dubai-last-metro/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"When does the last direct Dubai Metro train leave?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-last-metro/blob/main/METHOD.md",
   "headline": "At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669645",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-last-metro/blob/main/study.ipynb",
   "supplementary_tables": [

@@ -2,7 +2,7 @@
 
 # When does the last direct Dubai Metro train leave?
 
-**RTA timetable snapshot · 20 November 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669645.svg)](https://doi.org/10.5281/zenodo.25669645) &nbsp; **RTA timetable snapshot · 20 November 2026** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-last-metro) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -140,7 +140,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="When does the last direct Dubai Metro train leave?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “When does the last direct Dubai Metro train leave?” v1.0.0. Data from Roads and Transport Authority, Dubai · GTFS dated 20 November 2026. https://github.com/taza-ae/dubai-last-metro/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “When does the last direct Dubai Metro train leave?” v1.0.0. Data from Roads and Transport Authority, Dubai · GTFS dated 20 November 2026. https://doi.org/10.5281/zenodo.25669645
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
