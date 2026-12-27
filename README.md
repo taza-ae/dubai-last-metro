@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-last-metro&utm_content=cover"><img src="cover.jpg" alt="At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-last-metro/?utm_source=github&utm_medium=referral&utm_campaign=dubai-last-metro&utm_content=cover"><img src="cover.jpg" alt="At 23:30 on the Monday–Thursday schedule, only 532 of Dubai Metro’s 1,520 direct station pairs still had a departure left. That is 35% of the pairs in the RTA timetable dated 20 November 2026." width="100%"></a></p>
 
 # When does the last direct Dubai Metro train leave?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669645.svg)](https://doi.org/10.5281/zenodo.25669645) &nbsp; **RTA timetable snapshot · 20 November 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669645.svg)](https://doi.org/10.5281/zenodo.25669645) &nbsp; **RTA timetable snapshot · 20 November 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-last-metro/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-last-metro/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-last-metro) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
